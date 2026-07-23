@@ -5,7 +5,6 @@ A deep learning project that classifies Amazon product reviews into 5 sentiment 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue?logo=python&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.15+-orange?logo=tensorflow&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.30+-red?logo=streamlit&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
 
