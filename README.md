@@ -1,5 +1,10 @@
 # Sentiment Analysis Using RNN / Deep RNN
 
+> **Known problems**
+>
+> - **The test scores are too high.** Rare classes were oversampled before the data was split: 885 three-star reviews became 5,000. Copies of the same review therefore end up in both the training and the test data. The split has to come first, and only the training part should be oversampled.
+> - **It can't be run as it stands.** `download_data.py`, `app.py`, `eda_visualization.py` and `requirements.txt` are described below but aren't in the repository.
+
 A deep learning project that classifies Amazon product reviews into 5 sentiment categories (1–5 stars) using Recurrent Neural Networks. Three architectures are trained and compared: Simple RNN, LSTM, and Bidirectional LSTM (Deep RNN).
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue?logo=python&logoColor=white)
